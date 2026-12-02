@@ -7,10 +7,10 @@
 * `run.py`: Script chạy toàn bộ quy trình thực nghiệm (tinh chỉnh tham số độc lập, đánh giá trên tập chuẩn MovingAI, đo lường hiệu năng/bộ nhớ và xuất các bảng dữ liệu CSV).
 * `make_plots.py`: Script đọc dữ liệu từ thư mục `results/` để tự động vẽ và xuất toàn bộ đồ thị đánh giá.
 * `src/`: Thư mục chứa mã nguồn lõi:
-  * `grid_map.py`: Biểu diễn bản đồ lưới 2D, đọc định dạng `.map`/`.scen` của MovingAI và tính bản đồ khoảng cách an toàn (Euclidean Distance Transform).
+  * `grid_map.py`: Biểu diễn bản đồ lưới 2D, đọc định dạng `.map`/`.scen` của MovingAI và tính bản đồ khoảng cách an toàn.
   * `geometry.py`: Các hàm hình học, khoảng cách Octile, kiểm tra đường ngắm thẳng Bresenham (Line-of-Sight) và tính các chỉ số chất lượng đường đi.
-  * `astar.py`: Cài đặt thuật toán A* chuẩn (8 hướng, Octile heuristic).
-  * `theta_star.py`: Cài đặt thuật toán Basic Theta* (tìm kiếm góc bất kỳ - Any-angle).
+  * `astar.py`: Cài đặt thuật toán A* chuẩn (8 hướng).
+  * `theta_star.py`: Cài đặt thuật toán Basic Theta* (tìm kiếm góc bất kỳ).
   * `ga_planner.py`: Cài đặt MPMGA (đa quần thể di cư vòng tròn, đột biến phân hóa, lai ghép 1 điểm/2 điểm, xóa vòng lặp $O(L)$ và cắt tỉa tầm nhìn thẳng) cùng biến thể cơ sở `SGA_Base`.
 * `test/test_core.py`: Bộ kiểm thử đơn vị (`pytest`) xác minh tính hợp lệ của đường đi, tránh va chạm và tính đúng đắn của các toán tử.
 * `data/`: Dữ liệu bản đồ chuẩn MovingAI (`16room_000.map`, `random512-20-0.map` cùng tệp kịch bản `.scen`).
