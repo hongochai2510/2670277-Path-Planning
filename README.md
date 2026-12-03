@@ -2,7 +2,7 @@
 
 ## 1. Cấu trúc mã nguồn và tài nguyên tái lập
 
-* `config.yaml`: Tệp cấu hình toàn bộ tham số thực nghiệm (kích thước lưới `64x64`, `128x128`, `256x256`, số lượt chạy lặp `30` lần, hạt giống ngẫu nhiên `seed`, trọng số hàm mục tiêu đa tiêu chí và tham số quần thể MPMGA / `SGA_Base`).
+* `config.yaml`: Tệp cấu hình toàn bộ tham số thực nghiệm (số lượt chạy lặp `30` lần, hạt giống ngẫu nhiên `seed`, trọng số hàm mục tiêu đa tiêu chí và tham số quần thể MPMGA / `SGA_Base`).
 * `requirements.txt`: Danh sách thư viện Python và phiên bản cần thiết để chạy dự án.
 * `run.py`: Script chạy toàn bộ quy trình thực nghiệm (tinh chỉnh tham số độc lập, đánh giá trên tập chuẩn MovingAI, đo lường hiệu năng/bộ nhớ và xuất các bảng dữ liệu CSV).
 * `make_plots.py`: Script đọc dữ liệu từ thư mục `results/` để tự động vẽ và xuất toàn bộ đồ thị đánh giá.
@@ -11,10 +11,10 @@
   * `geometry.py`: Các hàm hình học, khoảng cách Octile, kiểm tra đường ngắm thẳng Bresenham (Line-of-Sight) và tính các chỉ số chất lượng đường đi.
   * `astar.py`: Cài đặt thuật toán A* chuẩn (8 hướng).
   * `theta_star.py`: Cài đặt thuật toán Basic Theta* (tìm kiếm góc bất kỳ).
-  * `ga_planner.py`: Cài đặt MPMGA (đa quần thể di cư vòng tròn, đột biến phân hóa, lai ghép 1 điểm/2 điểm, xóa vòng lặp $O(L)$ và cắt tỉa tầm nhìn thẳng) cùng biến thể cơ sở `SGA_Base`.
+  * `ga_planner.py`: Cài đặt MPMGA cùng biến thể cơ sở `SGA_Base`.
 * `test/test_core.py`: Bộ kiểm thử đơn vị (`pytest`) xác minh tính hợp lệ của đường đi, tránh va chạm và tính đúng đắn của các toán tử.
 * `data/`: Dữ liệu bản đồ chuẩn MovingAI (`16room_000.map`, `random512-20-0.map` cùng tệp kịch bản `.scen`).
-* `results/`: Thư mục lưu trữ toàn bộ kết quả đầu ra và thư mục biểu đồ `results/figures/`.
+* `results/`: Thư mục lưu trữ toàn bộ kết quả đầu ra và thư mục biểu đồ `results/figures/` (sau khi chạy `run.py`).
 
 ## 2. Cài đặt môi trường (`requirements.txt`)
 
