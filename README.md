@@ -14,7 +14,7 @@
   * `ga_planner.py`: Cài đặt MPMGA (đa quần thể di cư vòng tròn, đột biến phân hóa, lai ghép 1 điểm/2 điểm, xóa vòng lặp $O(L)$ và cắt tỉa tầm nhìn thẳng) cùng biến thể cơ sở `SGA_Base`.
 * `test/test_core.py`: Bộ kiểm thử đơn vị (`pytest`) xác minh tính hợp lệ của đường đi, tránh va chạm và tính đúng đắn của các toán tử.
 * `data/`: Dữ liệu bản đồ chuẩn MovingAI (`16room_000.map`, `random512-20-0.map` cùng tệp kịch bản `.scen`).
-* `results/`: Thư mục lưu trữ toàn bộ kết quả đầu ra  và thư mục biểu đồ `results/figures/`.
+* `results/`: Thư mục lưu trữ toàn bộ kết quả đầu ra và thư mục biểu đồ `results/figures/`.
 
 ## 2. Cài đặt môi trường (`requirements.txt`)
 
@@ -38,6 +38,4 @@ python run.py
 # 5. Sinh toàn bộ đồ thị
 python make_plots.py
 
-# (Tùy chọn) Thoát môi trường ảo test_env sau khi chạy xong
-deactivate
 ```
